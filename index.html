@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima</title>
+    <script src="js/script.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Previsão do tempo</h1>
+    <label for="cidade">Cidade: </label>
+    <input type="text" name="cidade" id="cidade">
+    <button onclick="acharClima()">Buscar</button>
+    <br>
+    <h1>Clima</h1>
+    <p id="desc">Descrição: </p>
+    <h2>Temperatura</h2>
+    <p id="temp">Temperatura: </p>
+    <p id="temp_max">Temperatura maxima: </p>
+    <p id="temp_min">Temperatura minima: </p>
+    <p id="sens_term">Sensação termica: </p>
+    <h2>Vento</h2>
+    <p id="vento">Velocidade do vento: </p>
+    <p id="dir_vento">Ângulo do vento: </p>
+</body>
+</html>
